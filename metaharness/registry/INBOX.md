@@ -1,61 +1,61 @@
-# Scan inbox: 2026-11-29
+# Scan inbox: 2026-12-01
 
 Ranked candidates from the daily multi-source sweep. Rate 0-10 (editorial: does it improve OUTCOMES in a composed harness?) and move keepers into registry.json, or strike a reject with one line why. Signal is cross-source: a ★ marks a tool that surfaced in more than one source, which is the strongest buy signal here.
 
 Sources swept live: GitHub (80), Hacker News (75), MCP Registry (50), npm (48).
-Unique candidates: 170 · corroborated (>1 source): 2.
+Unique candidates: 171 · corroborated (>1 source): 2.
 
 ## Ranked candidates (cross-source signal)
 
-- [ ] **earendil-works/pi** — heat 107 ★ [github+npm] · ★ 124,694 · npm — Standalone Model Context Protocol client for pi and other applications — https://github.com/earendil-works/pi
-- [ ] **ChromeDevTools/chrome-devtools-mcp** — heat 102 ★ [github+npm] · ★ 59,813 · npm — Chrome DevTools for coding agents — https://github.com/ChromeDevTools/chrome-devtools-mcp
-- [ ] **morluto/rea** — heat 100 [github] · ★ 483,170 — Reverse engineer anything with agents, from app behavior down to native binaries. — https://github.com/morluto/rea
-- [ ] **openclaw/openclaw** — heat 98 [github] · ★ 395,433 — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  — https://github.com/openclaw/openclaw
-- [ ] **deepseek-ai/deepseek-harness** — heat 96 [github] · ★ 288,737 — DeepSeek Harness: Everything is a Plugin. — https://github.com/deepseek-ai/deepseek-harness
-- [ ] **NousResearch/hermes-agent** — heat 95 [github] · ★ 266,978 — The agent that grows with you — https://github.com/NousResearch/hermes-agent
-- [ ] **n8n-io/n8n** — heat 93 [github] · ★ 212,472 — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. — https://github.com/n8n-io/n8n
-- [ ] **DietrichGebert/ponytail** — heat 93 [github] · ★ 201,335 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. — https://github.com/DietrichGebert/ponytail
-- [ ] **avelino/awesome-go** — heat 93 [github] · ★ 196,707 — A curated list of awesome Go frameworks, libraries and software — https://github.com/avelino/awesome-go
-- [ ] **ultraworkers/claw-code** — heat 93 [github] · ★ 194,702 — An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention. — https://github.com/ultraworkers/claw-code
-- [ ] **open-webui/open-webui** — heat 91 [github] · ★ 159,812 — User-friendly AI Interface (Supports Ollama, OpenAI API, ...) — https://github.com/open-webui/open-webui
-- [ ] **farion1231/cc-switch** — heat 91 [github] · ★ 157,975 — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io — https://github.com/farion1231/cc-switch
-- [ ] **anthropics/claude-code** — heat 91 [github] · ★ 157,492 — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, ex — https://github.com/anthropics/claude-code
-- [ ] **nextlevelbuilder/ui-ux-pro-max-skill** — heat 91 [github] · ★ 155,892 — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-- [ ] **Graphify-Labs/graphify** — heat 91 [github] · ★ 154,925 — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex,  — https://github.com/Graphify-Labs/graphify
-- [ ] **Shubhamsaboo/awesome-llm-apps** — heat 91 [github] · ★ 146,137 — 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. — https://github.com/Shubhamsaboo/awesome-llm-apps
-- [ ] **stablyai/orca** — heat 91 [github] · ★ 144,916 — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. — https://github.com/stablyai/orca
-- [ ] **JuliusBrussee/caveman** — heat 89 [github] · ★ 123,680 — why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. — https://github.com/JuliusBrussee/caveman
-- [ ] **Leonxlnx/taste-skill** — heat 89 [github] · ★ 122,988 — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages — https://github.com/Leonxlnx/taste-skill
-- [ ] **addyosmani/agent-skills** — heat 89 [github] · ★ 121,292 — Production-grade engineering skills for AI coding agents. — https://github.com/addyosmani/agent-skills
-- [ ] **thedotmack/claude-mem** — heat 89 [github] · ★ 120,621 — Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant — https://github.com/thedotmack/claude-mem
-- [ ] **pbakaus/impeccable** — heat 89 [github] · ★ 118,913 — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. — https://github.com/pbakaus/impeccable
-- [ ] **paperclipai/paperclip** — heat 89 [github] · ★ 118,172 — The open-source app everyone uses to manage agents at work — https://github.com/paperclipai/paperclip
-- [ ] **nexu-io/open-design** — heat 88 [github] · ★ 110,186 — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, im — https://github.com/nexu-io/open-design
-- [ ] **google-gemini/gemini-cli** — heat 88 [github] · ★ 109,371 — An open-source AI agent that brings the power of Gemini directly into your terminal. — https://github.com/google-gemini/gemini-cli
-- [ ] **D4Vinci/Scrapling** — heat 88 [github] · ★ 107,040 — 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EM — https://github.com/D4Vinci/Scrapling
-- [ ] **tt-a1i/archify** — heat 88 [github] · ★ 101,409 — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthro — https://github.com/tt-a1i/archify
-- [ ] **punkpeye/awesome-mcp-servers** — heat 88 [github] · ★ 98,645 — A collection of MCP servers. — https://github.com/punkpeye/awesome-mcp-servers
-- [ ] **Egonex-AI/Understand-Anything** — heat 87 [github] · ★ 94,901 — Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works wit — https://github.com/Egonex-AI/Understand-Anything
-- [ ] **heygen-com/hyperframes** — heat 87 [github] · ★ 92,589 — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render  — https://github.com/heygen-com/hyperframes
+- [ ] **earendil-works/pi** — heat 107 ★ [github+npm] · ★ 124,919 · npm — Standalone Model Context Protocol client for pi and other applications — https://github.com/earendil-works/pi
+- [ ] **ChromeDevTools/chrome-devtools-mcp** — heat 102 ★ [github+npm] · ★ 59,967 · npm — Chrome DevTools for coding agents — https://github.com/ChromeDevTools/chrome-devtools-mcp
+- [ ] **morluto/rea** — heat 100 [github] · ★ 484,791 — Reverse engineer anything with agents, from app behavior down to native binaries. — https://github.com/morluto/rea
+- [ ] **openclaw/openclaw** — heat 98 [github] · ★ 395,486 — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  — https://github.com/openclaw/openclaw
+- [ ] **deepseek-ai/deepseek-harness** — heat 96 [github] · ★ 289,243 — DeepSeek Harness: Everything is a Plugin. — https://github.com/deepseek-ai/deepseek-harness
+- [ ] **NousResearch/hermes-agent** — heat 95 [github] · ★ 267,285 — The agent that grows with you — https://github.com/NousResearch/hermes-agent
+- [ ] **n8n-io/n8n** — heat 93 [github] · ★ 212,625 — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. — https://github.com/n8n-io/n8n
+- [ ] **DietrichGebert/ponytail** — heat 93 [github] · ★ 202,267 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. — https://github.com/DietrichGebert/ponytail
+- [ ] **avelino/awesome-go** — heat 93 [github] · ★ 196,937 — A curated list of awesome Go frameworks, libraries and software — https://github.com/avelino/awesome-go
+- [ ] **ultraworkers/claw-code** — heat 93 [github] · ★ 194,688 — An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention. — https://github.com/ultraworkers/claw-code
+- [ ] **open-webui/open-webui** — heat 91 [github] · ★ 159,905 — User-friendly AI Interface (Supports Ollama, OpenAI API, ...) — https://github.com/open-webui/open-webui
+- [ ] **farion1231/cc-switch** — heat 91 [github] · ★ 158,227 — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io — https://github.com/farion1231/cc-switch
+- [ ] **anthropics/claude-code** — heat 91 [github] · ★ 157,645 — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, ex — https://github.com/anthropics/claude-code
+- [ ] **nextlevelbuilder/ui-ux-pro-max-skill** — heat 91 [github] · ★ 156,366 — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- [ ] **Graphify-Labs/graphify** — heat 91 [github] · ★ 155,447 — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex,  — https://github.com/Graphify-Labs/graphify
+- [ ] **stablyai/orca** — heat 91 [github] · ★ 147,291 — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. — https://github.com/stablyai/orca
+- [ ] **Shubhamsaboo/awesome-llm-apps** — heat 91 [github] · ★ 146,414 — 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. — https://github.com/Shubhamsaboo/awesome-llm-apps
+- [ ] **JuliusBrussee/caveman** — heat 89 [github] · ★ 123,987 — why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. — https://github.com/JuliusBrussee/caveman
+- [ ] **Leonxlnx/taste-skill** — heat 89 [github] · ★ 123,616 — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages — https://github.com/Leonxlnx/taste-skill
+- [ ] **addyosmani/agent-skills** — heat 89 [github] · ★ 121,614 — Production-grade engineering skills for AI coding agents. — https://github.com/addyosmani/agent-skills
+- [ ] **thedotmack/claude-mem** — heat 89 [github] · ★ 120,916 — Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant — https://github.com/thedotmack/claude-mem
+- [ ] **pbakaus/impeccable** — heat 89 [github] · ★ 119,602 — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. — https://github.com/pbakaus/impeccable
+- [ ] **paperclipai/paperclip** — heat 89 [github] · ★ 118,482 — The open-source app everyone uses to manage agents at work — https://github.com/paperclipai/paperclip
+- [ ] **nexu-io/open-design** — heat 88 [github] · ★ 110,403 — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, im — https://github.com/nexu-io/open-design
+- [ ] **google-gemini/gemini-cli** — heat 88 [github] · ★ 109,448 — An open-source AI agent that brings the power of Gemini directly into your terminal. — https://github.com/google-gemini/gemini-cli
+- [ ] **D4Vinci/Scrapling** — heat 88 [github] · ★ 107,274 — 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EM — https://github.com/D4Vinci/Scrapling
+- [ ] **tt-a1i/archify** — heat 88 [github] · ★ 101,809 — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthro — https://github.com/tt-a1i/archify
+- [ ] **punkpeye/awesome-mcp-servers** — heat 88 [github] · ★ 98,671 — A collection of MCP servers. — https://github.com/punkpeye/awesome-mcp-servers
+- [ ] **Egonex-AI/Understand-Anything** — heat 87 [github] · ★ 95,012 — Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works wit — https://github.com/Egonex-AI/Understand-Anything
+- [ ] **heygen-com/hyperframes** — heat 87 [github] · ★ 93,378 — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render  — https://github.com/heygen-com/hyperframes
 
 ## Lane: GitHub
-- [ ] earendil-works/pi (★ 124,694 · npm) — https://github.com/earendil-works/pi
-- [ ] ChromeDevTools/chrome-devtools-mcp (★ 59,813 · npm) — https://github.com/ChromeDevTools/chrome-devtools-mcp
-- [ ] morluto/rea (★ 483,170) — https://github.com/morluto/rea
-- [ ] openclaw/openclaw (★ 395,433) — https://github.com/openclaw/openclaw
-- [ ] deepseek-ai/deepseek-harness (★ 288,737) — https://github.com/deepseek-ai/deepseek-harness
-- [ ] NousResearch/hermes-agent (★ 266,978) — https://github.com/NousResearch/hermes-agent
-- [ ] n8n-io/n8n (★ 212,472) — https://github.com/n8n-io/n8n
-- [ ] DietrichGebert/ponytail (★ 201,335) — https://github.com/DietrichGebert/ponytail
-- [ ] avelino/awesome-go (★ 196,707) — https://github.com/avelino/awesome-go
-- [ ] ultraworkers/claw-code (★ 194,702) — https://github.com/ultraworkers/claw-code
+- [ ] earendil-works/pi (★ 124,919 · npm) — https://github.com/earendil-works/pi
+- [ ] ChromeDevTools/chrome-devtools-mcp (★ 59,967 · npm) — https://github.com/ChromeDevTools/chrome-devtools-mcp
+- [ ] morluto/rea (★ 484,791) — https://github.com/morluto/rea
+- [ ] openclaw/openclaw (★ 395,486) — https://github.com/openclaw/openclaw
+- [ ] deepseek-ai/deepseek-harness (★ 289,243) — https://github.com/deepseek-ai/deepseek-harness
+- [ ] NousResearch/hermes-agent (★ 267,285) — https://github.com/NousResearch/hermes-agent
+- [ ] n8n-io/n8n (★ 212,625) — https://github.com/n8n-io/n8n
+- [ ] DietrichGebert/ponytail (★ 202,267) — https://github.com/DietrichGebert/ponytail
+- [ ] avelino/awesome-go (★ 196,937) — https://github.com/avelino/awesome-go
+- [ ] ultraworkers/claw-code (★ 194,688) — https://github.com/ultraworkers/claw-code
 
 ## Lane: Hacker News
 - [ ] DeepClaude – Claude Code agent loop with DeepSeek V4 Pro (HN 678) — https://github.com/aattaran/deepclaude
 - [ ] MCP server that reduces Claude Code context consumption by 98% (HN 570) — https://mksg.lu/blog/context-mode
 - [ ] Agent Skills (HN 544) — https://agentskills.io/home
 - [ ] Claude Code reads AGENTS.md only when telemetry is on [fixed] (HN 486) — https://blog.szypowi.cz/p/claude-code-reads-agents.md-only-when-telemetry-is-on/
-- [ ] Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email (HN 422) — https://techstackups.com/articles/google-workspace-ai-agents-mcp/
+- [ ] Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email (HN 427) — https://techstackups.com/articles/google-workspace-ai-agents-mcp/
 - [ ] Show HN: Lathe – Use LLMs to learn a new domain, not skip past it (HN 402) — https://github.com/devenjarvis/lathe
 - [ ] Agent Skills (HN 376) — https://addyosmani.com/blog/agent-skills/
 - [ ] SkillsBench: Benchmarking how well agent skills work across diverse tasks (HN 364) — https://arxiv.org/abs/2602.12670
@@ -71,16 +71,16 @@ Unique candidates: 170 · corroborated (>1 source): 2.
 - [ ] ae.datadubai/dubai-real-estate (new) — https://github.com/datadubai/dubai-real-estate-dld
 
 ## Lane: npm
-- [ ] earendil-works/pi (★ 124,694 · npm) — https://github.com/earendil-works/pi
-- [ ] ChromeDevTools/chrome-devtools-mcp (★ 59,813 · npm) — https://github.com/ChromeDevTools/chrome-devtools-mcp
-- [ ] @adobe/design-data-agent-mcp (npm 3,964) — git+https://github.com/adobe/spectrum-design-data.git
-- [ ] react-isokit (npm 1,856) — git+https://github.com/aadilghani1/isokit.git
-- [ ] fritzkit (npm 1,451) — git+https://github.com/pmaxhogan/fritzkit.git
-- [ ] observability-toolkit-hooks (npm 746) — https://www.npmjs.com/package/observability-toolkit-hooks
-- [ ] @dsh-cc/skill-loader (npm 520) — git+https://github.com/dsh-cc/dsh-cc.git
-- [ ] @neat.is/claude-skill (npm 306) — git+https://github.com/NEAT-Technologies/Neat.git
-- [ ] hyper-animator (npm 248) — git+https://github.com/realpkuasule/hyper-animator-2.git
-- [ ] @intentsolutionsio/claude-pack (npm 197) — git+https://github.com/jeremylongshore/claude-code-plugins-plus-skills.git
+- [ ] earendil-works/pi (★ 124,919 · npm) — https://github.com/earendil-works/pi
+- [ ] ChromeDevTools/chrome-devtools-mcp (★ 59,967 · npm) — https://github.com/ChromeDevTools/chrome-devtools-mcp
+- [ ] @adobe/design-data-agent-mcp (npm 3,504) — git+https://github.com/adobe/spectrum-design-data.git
+- [ ] react-isokit (npm 1,987) — git+https://github.com/aadilghani1/isokit.git
+- [ ] fritzkit (npm 1,450) — git+https://github.com/pmaxhogan/fritzkit.git
+- [ ] @dsh-cc/skill-loader (npm 335) — git+https://github.com/dsh-cc/dsh-cc.git
+- [ ] @intentsolutionsio/claude-pack (npm 195) — git+https://github.com/jeremylongshore/claude-code-plugins-plus-skills.git
+- [ ] hyper-animator (npm 188) — git+https://github.com/realpkuasule/hyper-animator-2.git
+- [ ] observability-toolkit-hooks (npm 121) — https://www.npmjs.com/package/observability-toolkit-hooks
+- [ ] @spawnmailhq/claude-code-skill (npm 21) — https://www.npmjs.com/package/@spawnmailhq/claude-code-skill
 
 ## Going stale (re-verify these still exist and ship)
 - [ ] anthropics/skills: frontend-design (last verified 2026-08-13)
